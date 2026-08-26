@@ -1,12 +1,12 @@
 // Shanthi Foods website settings
-const WHATSAPP_NUMBER = "918072358405";
+const WHATSAPP_NUMBER = "918220899298";
 
 const products = [
-  { name: "Idli Podi", tamil: "இட்லி பொடி", price: 65, image: "images/idli-podi.jpg", desc: "Perfect with idli, dosa and chapathi." },
-  { name: "Paruppu Podi", tamil: "பருப்பு பொடி", price: 65, image: "images/paruppu-podi.jpg", desc: "A comforting podi for hot rice." },
-  { name: "Poondu Podi", tamil: "பூண்டு பொடி", price: 65, image: "images/poondu-podi.jpg", desc: "Garlic-rich flavour for everyday meals." },
-  { name: "Verkadalai Podi", tamil: "வேர்க்கடலை பொடி", price: 65, image: "images/verkadalai-podi.jpg", desc: "Roasted peanut flavour with a spicy kick." },
-  { name: "Karivepila Podi", tamil: "கரிவேப்பிலை பொடி", price: 45, image: "images/karivepila-podi.jpg", desc: "A fragrant curry-leaf podi for rice and more." },
+  { name: "Idli Podi", tamil: "இட்லி பொடி", price: 65, image: "idli-podi.jpg", desc: "Perfect with idli, dosa and chapathi." },
+  { name: "Paruppu Podi", tamil: "பருப்பு பொடி", price: 65, image: "paruppu-podi.jpg", desc: "A comforting podi for hot rice." },
+  { name: "Poondu Podi", tamil: "பூண்டு பொடி", price: 65, image: "poondu-podi.jpg", desc: "Garlic-rich flavour for everyday meals." },
+  { name: "Verkadalai Podi", tamil: "வேர்க்கடலை பொடி", price: 65, image: "verkadalai-podi.jpg", desc: "Roasted peanut flavour with a spicy kick." },
+  { name: "Karivepila Podi", tamil: "கரிவேப்பிலை பொடி", price: 45, image: "karivepila-podi.jpg", desc: "A fragrant curry-leaf podi for rice and more." },
   
 ];
 
