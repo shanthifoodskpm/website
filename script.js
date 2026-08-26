@@ -6,7 +6,7 @@ const products = [
   { name: "Paruppu Podi", tamil: "பருப்பு பொடி", price: 65, image: "paruppu-podi.jpg", desc: "A comforting podi for hot rice." },
   { name: "Poondu Podi", tamil: "பூண்டு பொடி", price: 65, image: "poondu-podi.jpg", desc: "Garlic-rich flavour for everyday meals." },
   { name: "Verkadalai Podi", tamil: "வேர்க்கடலை பொடி", price: 65, image: "verkadalai-podi.jpg", desc: "Roasted peanut flavour with a spicy kick." },
-  { name: "Karivepila Podi", tamil: "கரிவேப்பிலை பொடி", price: 45, image: "karivepila-podi.jpg", desc: "A fragrant curry-leaf podi for rice and more." },
+  { name: "Karivepila Podi", tamil: "கறிவேப்பிலை பொடி", price: 45, image: "karivepila-podi.jpg", desc: "A fragrant curry-leaf podi for rice and more." },
   
 ];
 
