@@ -1,0 +1,27 @@
+{
+  "name": "shanthi-foods-website",
+  "version": "1.0.0",
+  "description": "Shanthi Foods KPM - Authentic homemade podi from Kanchipuram",
+  "main": "script.js",
+  "scripts": {
+    "test": "echo \"No tests specified\""
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/shanthifoodskpm/website.git"
+  },
+  "keywords": [
+    "shanthi-foods",
+    "podi",
+    "homemade"
+  ],
+  "author": "Shanthi Foods KPM",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/shanthifoodskpm/website/issues"
+  },
+  "homepage": "https://github.com/shanthifoodskpm/website#readme",
+  "dependencies": {
+    "@vercel/speed-insights": "^2.0.0"
+  }
+}
